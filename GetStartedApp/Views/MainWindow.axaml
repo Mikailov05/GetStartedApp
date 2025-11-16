@@ -1,0 +1,40 @@
+<Window
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="https://github.com/avaloniaui/directives"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    x:Class="GetStartedApp.MainWindow"
+    Width="400"
+    Height="300"
+    CanResize="False"
+    WindowStartupLocation="CenterScreen"
+    Title="Temperature Converter">
+
+    <StackPanel Margin="20">
+
+        <Border Background="#D0EBFF" Padding="10" CornerRadius="5">
+            <TextBlock Text="Temperature Converter"
+                       FontSize="20"
+                       HorizontalAlignment="Center"/>
+        </Border>
+
+        <Grid Margin="0,20,0,0"
+              ColumnDefinitions="120,100"
+              RowDefinitions="Auto,Auto,Auto">
+
+            <TextBlock Text="Celsius:" Grid.Row="0" Grid.Column="0" VerticalAlignment="Center"/>
+            <TextBox Name="CelsiusBox" Grid.Row="0" Grid.Column="1"/>
+
+            <TextBlock Text="Fahrenheit:" Grid.Row="1" Grid.Column="0" VerticalAlignment="Center"/>
+            <TextBox Name="FahrenheitBox" Grid.Row="1" Grid.Column="1"/>
+
+            <Button Grid.Row="2" Grid.Column="1"
+                    Content="Calculate"
+                    Margin="0,10,0,0"
+                    Click="Button_OnClick"/>
+        </Grid>
+
+    </StackPanel>
+
+</Window>
